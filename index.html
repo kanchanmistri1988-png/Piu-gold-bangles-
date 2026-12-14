@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6d174e"><link rel="manifest" href="manifest.json">
+<title>PIU GOLD BANGLES</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">✦ PIU GOLD BANGLES ✦</div><small>Artificial Jewellery • Wholesale</small></header>
+<main>
+<section class="welcome"><h1>দোকানের হিসাব</h1><p>বিল • স্টক • বকেয়া • লাভ-ক্ষতি</p></section>
+<nav>
+<button data-tab="bill" class="active">বিল তৈরি</button><button data-tab="stock">স্টক</button>
+<button data-tab="customers">কাস্টমার</button><button data-tab="reports">রিপোর্ট</button>
+</nav>
+<section id="bill" class="panel active">
+<h2>নতুন বিল</h2>
+<label>কাস্টমারের নাম<input id="buyer" placeholder="নাম লিখুন"></label>
+<div class="grid"><label>প্রোডাক্ট<input id="bproduct" placeholder="প্রোডাক্ট"></label><label>পরিমাণ<input id="bqty" type="number" min="1" value="1"></label><label>দর (₹)<input id="bprice" type="number" min="0" value="0"></label></div>
+<button id="addline">বিলে যোগ করুন</button><div id="lines"></div>
+<div class="grid"><label>জমা (₹)<input id="paid" type="number" value="0" min="0"></label><div class="total">মোট: ₹<b id="billtotal">0</b><br>বাকি: ₹<b id="billdue">0</b></div></div>
+<button class="primary" id="savebill">বিল সেভ ও প্রিন্ট</button>
+</section>
+<section id="stock" class="panel"><h2>স্টক যোগ করুন</h2>
+<div class="grid"><label>প্রোডাক্ট<input id="sname"></label><label>পরিমাণ<input id="sqty" type="number" value="0"></label><label>ক্রয় দর ₹<input id="scost" type="number" value="0"></label><label>বিক্রয় দর ₹<input id="sprice" type="number" value="0"></label></div>
+<button class="primary" id="savestock">স্টক সেভ</button><div id="stocklist"></div></section>
+<section id="customers" class="panel"><h2>কাস্টমার বকেয়া</h2><div id="customerlist"></div></section>
+<section id="reports" class="panel"><h2>দৈনিক হিসাব</h2><div id="report"></div><button id="export">ব্যাকআপ ডাউনলোড</button><label class="restore">ব্যাকআপ ফেরত আনুন<input id="restore" type="file" accept="application/json"></label></section>
+</main>
+<footer>34, GNPC Road, Purnima Lodge, 1st &amp; 2nd Floor, Ranaghat, Nadia, West Bengal – 741201<br>8910300620 • 9874231170</footer>
+<script src="app.js"></script>
+</body></html>
